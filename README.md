@@ -9,9 +9,9 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2412.20138"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2412.20138-B31B1B?logo=arxiv"/></a>
-  <a href="https://x.com/TauricResearch"><img alt="X" src="https://img.shields.io/badge/X-TauricResearch-white?logo=x&amp;logoColor=white"/></a>
-  <a href="https://github.com/TauricResearch/"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-TauricResearch-14C290?logo=github&amp;logoColor=white"/></a>
-  <a href="https://www.youtube.com/@TauricResearch"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-TauricResearch-FF0000?logo=youtube&amp;logoColor=white"/></a>
+  <a href="https://x.com/TauricResearch"><img alt="X" src="https://img.shields.io/badge/X-TauricResearch-white?logo=x&logoColor=white"/></a>
+  <a href="https://github.com/TauricResearch/"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-TauricResearch-14C290?logo=github&logoColor=white"/></a>
+  <a href="https://www.youtube.com/@TauricResearch"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-TauricResearch-FF0000?logo=youtube&logoColor=white"/></a>
   <a href="https://tauric.ai/"><img alt="Website" src="https://img.shields.io/badge/Website-tauric.ai-14C290?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PHBhdGggZD0iTTIgMTJoMjBNMTIgMmExNSAxNSAwIDAgMSAwIDIwTTEyIDJhMTUgMTUgMCAwIDAgMCAyMCIvPjwvc3ZnPg=="/></a>
 </p>
 
@@ -36,6 +36,11 @@
 <p align="center">
   <img src="assets/demo.gif" alt="TradingAgents researching a question in the terminal" width="100%">
 </p>
+
+> **Live trading extension (this fork)**  
+> This repository includes an optional live-trading extension under [`extensions/live-trading/`](extensions/live-trading/).  
+> It adds an **execution agent**, a **live-trade-execution skill**, and a small **MetaTrader 5 bridge** so the AI can propose and place trades (paper by default, live when you explicitly enable it).  
+> See the extension README for setup, safety notes, and how to use it with XAUUSD / forex and local Ollama.
 
 ## Quick start
 
@@ -116,7 +121,7 @@ For a known kind of research it follows a skill:
 | Risk      | portfolio review, risk assessment, thesis review                                       |
 
 You can add your own agents and skills as Markdown files ([docs/usage.md](docs/usage.md)). TradingAgents researches
-and answers; it does not place trades.
+and answers; it does not place trades by default. This fork adds an optional live-trading path — see [`extensions/live-trading/`](extensions/live-trading/).
 
 ## Documentation
 

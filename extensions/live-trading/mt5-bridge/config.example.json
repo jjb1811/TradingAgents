@@ -1,0 +1,11 @@
+{
+  "mode": "paper",
+  "host": "127.0.0.1",
+  "port": 8765,
+  "allowed_symbols": ["XAUUSD", "XAUUSDm", "EURUSD", "GBPUSD", "USDJPY", "USDCHF", "AUDUSD", "USDCAD", "NZDUSD"],
+  "max_risk_percent": 1.0,
+  "max_open_positions": 3,
+  "magic": 20261128,
+  "default_volume": 0.01,
+  "comment_prefix": "TA-"
+}
